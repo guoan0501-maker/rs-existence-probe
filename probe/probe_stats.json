@@ -1,0 +1,64 @@
+{
+ "total": 3292,
+ "pos": 1646,
+ "neg": 1646,
+ "neg_by_source": {
+  "template_substitution": 823,
+  "pope_polling": 823
+ },
+ "generic_total": 452,
+ "generic_balance": {
+  "1": 226,
+  "0": 226
+ },
+ "images": 2240,
+ "templates_unique": 856,
+ "class_pos": {
+  "vehicle": 828,
+  "ship": 244,
+  "harbor": 142,
+  "bridge": 135,
+  "overpass": 89,
+  "roundabout": 60,
+  "airplane": 40,
+  "windmill": 27,
+  "airport": 24,
+  "chimney": 24,
+  "stadium": 15,
+  "dam": 11,
+  "helicopter": 7
+ },
+ "class_neg": {
+  "trainstation": 75,
+  "golf field": 75,
+  "tennis court": 75,
+  "soccer ball field": 72,
+  "helicopter": 72,
+  "container crane": 71,
+  "roundabout": 69,
+  "expressway service area": 69,
+  "windmill": 69,
+  "overpass": 68,
+  "helipad": 67,
+  "expressway toll station": 67,
+  "bridge": 66,
+  "ground track field": 65,
+  "storage tank": 64,
+  "chimney": 63,
+  "stadium": 63,
+  "airplane": 61,
+  "airport": 58,
+  "basketball court": 58,
+  "baseball diamond": 58,
+  "harbor": 57,
+  "dam": 54,
+  "swimming pool": 52,
+  "ship": 44,
+  "vehicle": 34
+ },
+ "dropped": {
+  "非存在谓词结构": 4224,
+  "非 yes": 1420,
+  "类别不在标注中": 499
+ }
+}
