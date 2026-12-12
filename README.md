@@ -122,8 +122,13 @@ MIT for the code and the probe. VRSBench images and annotations are subject to t
 ## Citation
 
 ```bibtex
-@article{existence_drift_2026,
+@article{guo2026existence,
+  author = {Guo, An},
   title  = {Domain Adaptation Degrades Existence Judgment in Remote Sensing Vision-Language Models},
   year   = {2026}
 }
 ```
+
+## Contact
+
+An Guo. Issues and pull requests on this repository are welcome.
