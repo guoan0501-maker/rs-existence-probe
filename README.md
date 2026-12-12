@@ -123,7 +123,7 @@ MIT for the code and the probe. VRSBench images and annotations are subject to t
 
 ```bibtex
 @article{guo2026existence,
-  author = {Guo, An},
+  author = {Guo, An and Zheng, Zhaowen and Zhang, Zhihao},
   title  = {Domain Adaptation Degrades Existence Judgment in Remote Sensing Vision-Language Models},
   year   = {2026}
 }
@@ -131,4 +131,4 @@ MIT for the code and the probe. VRSBench images and annotations are subject to t
 
 ## Contact
 
-An Guo. Issues and pull requests on this repository are welcome.
+An Guo, Zhaowen Zheng and Zhihao Zhang, School of Mathematics and Systems Science, Guangdong Polytechnic Normal University. Issues and pull requests are welcome.
